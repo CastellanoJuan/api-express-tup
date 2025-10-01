@@ -1,7 +1,7 @@
 {
-  "name": "api-express-tup",
-  "version": "1.0.0",
-  "description": "API Express.js para TUP - Lab 4 (proxy TMDB con endpoints solicitados)",
+  "name": "api-express-tup-ready",
+  "version": "1.1.1",
+  "description": "API Express.js TUP – TMDB proxy (v3 or v4 token) + Husky v10 + ESLint v9 flat config",
   "type": "module",
   "main": "src/index.js",
   "scripts": {
@@ -26,6 +26,7 @@
     "@eslint/js": "^9.36.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^9.1.0",
+    "globals": "^15.12.0",
     "husky": "^9.0.11",
     "nodemon": "^3.1.7",
     "prettier": "^3.3.3"

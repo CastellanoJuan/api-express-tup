@@ -15,17 +15,18 @@ app.use(cors());
 app.use(express.json());
 app.use(morgan("dev"));
 
+// Health
 app.get("/", (_req, res) => {
-  res.status(200).json({ status: "ok", data: { name: "API Express TUP", version: "1.0.0" } });
+  res.status(200).json({ status: "ok", data: { name: "API Express TUP", version: "1.1.1" } });
 });
 
 app.use(`${API_PREFIX}/movies`, moviesRouter);
 
-app.use((req, res) => {
-  res.status(404).json({ status: "error", msg: "Not Found" });
-});
+// 404
+app.use((req, res) => res.status(404).json({ status: "error", msg: "Not Found" }));
 
-// eslint-disable-next-line no-unused-vars
+// Error handler
+ 
 app.use((err, _req, res, _next) => {
   console.error(err);
   res.status(500).json({ status: "error", msg: "Error inesperado al obtener la información" });

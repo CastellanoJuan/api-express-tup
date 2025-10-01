@@ -1,0 +1,125 @@
+{
+  "info": {
+    "name": "API Express TUP - Movies",
+    "_postman_id": "b7e9d0d2-1dbf-4a22-9b7f-111111111111",
+    "description": "Colección para probar la API Express TUP (movies).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "List - default (~60 items)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/movies",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "movies"
+          ]
+        }
+      }
+    },
+    {
+      "name": "List - with filters",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/movies?year=2023&sort_by=vote_average&order=desc&lang=es-AR",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "movies"
+          ],
+          "query": [
+            {
+              "key": "year",
+              "value": "2023"
+            },
+            {
+              "key": "sort_by",
+              "value": "vote_average"
+            },
+            {
+              "key": "order",
+              "value": "desc"
+            },
+            {
+              "key": "lang",
+              "value": "es-AR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "List - single TMDB page",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/movies?page=1&lang=es-AR",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "movies"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "lang",
+              "value": "es-AR"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Detail by id (Fight Club = 550)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/movies/550",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "movies",
+            "550"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000/api/v1"
+    }
+  ]
+}
