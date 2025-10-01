@@ -1,0 +1,33 @@
+{
+  "name": "api-express-tup",
+  "version": "1.0.0",
+  "description": "API Express.js para TUP - Lab 4 (proxy TMDB con endpoints solicitados)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prepare": "husky"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^9.1.0",
+    "husky": "^9.0.11",
+    "nodemon": "^3.1.7",
+    "prettier": "^3.3.3"
+  }
+}
